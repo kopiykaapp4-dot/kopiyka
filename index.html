@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Копійка: облік особистих фінансів для Windows</title>
+<meta name="description" content="Програма для Windows, що показує, куди йдуть гроші й скільки їх буде далі. Записи лишаються на твоєму комп'ютері.">
+<meta property="og:title" content="Копійка">
+<meta property="og:description" content="Видно, куди йдуть гроші. Облік особистих фінансів для Windows.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#eceef2">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script src="site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">До змісту</a>
+<header class="top wrap">
+  <a class="brand" href="index.html"><img src="icon.svg" alt="" width="40" height="40">Копійка</a>
+  <nav aria-label="Розділи">
+    <a href="#pages">Можливості</a>
+    <a href="#data">Твої дані</a>
+    <a href="#questions">Запитання</a>
+  </nav>
+  <span class="get" data-get>Скоро в Microsoft Store</span>
+</header>
+
+<main id="main">
+  <section class="hero mesh wrap" style="--m0:#1c2fe0;--m1:#ff8a3c;--m2:#ff5f7e;--m3:#ffb02e;--m4:#1668e8">
+    <i></i><i></i><i></i><i></i>
+    <div class="say">
+      <h1>Видно, куди йдуть гроші</h1>
+      <p>Напиши витрату одним рядком, а «Копійка» розкладе її по місцях.</p>
+    </div>
+    <div class="coin" aria-hidden="true"></div>
+    <form class="try" id="try" hidden>
+      <label for="line">Спробуй: що сталося з грошима?</label>
+      <div class="field">
+        <input id="line" value="кава 65 вчора" maxlength="80" autocomplete="off" spellcheck="false">
+        <button>Записати</button>
+      </div>
+      <output id="result" for="line"></output>
+      <div class="examples" aria-label="Приклади">
+        <button type="button">таксі 180</button>
+        <button type="button">+25000 зарплата</button>
+        <button type="button">піца 420 #друзі</button>
+        <button type="button">книга 300 12.02</button>
+      </div>
+    </form>
+  </section>
+
+  <figure class="window wrap">
+    <img src="images/home.webp" width="2040" height="1275" alt="Головна сторінка програми: усі гроші разом, скільки можна витрачати щодня, доходи, витрати й категорії">
+  </figure>
+
+  <section class="pages wrap" id="pages">
+    <h2>Кожна сторінка відповідає на своє запитання</h2>
+
+    <article class="page mesh" style="--m0:#1457b8;--m1:#ffc83d;--m2:#39a9f0;--m3:#ff9a5c;--m4:#0b3f8f">
+      <i></i><i></i><i></i><i></i>
+      <div>
+        <h3>Чи вистачить до зарплати?</h3>
+        <p>Прогноз показує баланс на 30, 60 або 90 днів. Можна приміряти покупку й побачити, що буде після неї.</p>
+      </div>
+      <div class="shot"><img loading="lazy" src="images/forecast.webp" width="1500" height="1191" alt="Сторінка прогнозу з графіком балансу наперед"></div>
+    </article>
+
+    <article class="page mesh" style="--m0:#3422b8;--m1:#cf2fa8;--m2:#7a5cff;--m3:#cf2fa8;--m4:#1f4dff">
+      <i></i><i></i><i></i><i></i>
+      <div>
+        <h3>На що пішла зарплата?</h3>
+        <p>Аналітика малює шлях грошей від доходів до категорій і порівнює місяць із попереднім.</p>
+      </div>
+      <div class="shot"><img loading="lazy" src="images/analytics.webp" width="1500" height="1191" alt="Сторінка аналітики: потік грошей від доходів до категорій"></div>
+    </article>
+
+    <article class="page mesh" style="--m0:#92208f;--m1:#ff6b4a;--m2:#ff3f8e;--m3:#ffc83d;--m4:#5a2be0">
+      <i></i><i></i><i></i><i></i>
+      <div>
+        <h3>Коли буде новий ноутбук?</h3>
+        <p>Цілі рахують, скільки відкладати щомісяця, щоб устигнути до потрібної дати.</p>
+      </div>
+      <div class="shot"><img loading="lazy" src="images/goals.webp" width="1500" height="1041" alt="Сторінка цілей: ноутбук, подорож і подушка безпеки"></div>
+    </article>
+
+    <article class="page mesh" style="--m0:#0a4fc4;--m1:#00b89c;--m2:#2f8dff;--m3:#00d0b0;--m4:#3b2bd9">
+      <i></i><i></i><i></i><i></i>
+      <div>
+        <h3>Скільки можна сьогодні?</h3>
+        <p>Бюджет стежить за лімітами категорій, а головна показує безпечну суму на день.</p>
+      </div>
+      <div class="shot"><img loading="lazy" src="images/budget.webp" width="1500" height="1191" alt="Сторінка бюджету з лімітами за категоріями"></div>
+    </article>
+
+    <p class="also">Ще є борги, регулярні платежі, бажання, календар витрат, рахунки в доларах і євро, нагадування та <a href="images/report.webp">місячний звіт</a> для друку або PDF.</p>
+  </section>
+
+  <section class="data wrap" id="data">
+    <h2>Записи не залишають твій комп'ютер</h2>
+    <dl>
+      <div><dt>Банк</dt><dd>Не підключається. Номери карток програма не просить.</dd></div>
+      <div><dt>Інтернет</dt><dd>Сама програма звертається лише до сайту НБУ, коли ти оновлюєш курс валют.</dd></div>
+      <div><dt>Акаунт</dt><dd>Створюється на комп'ютері, без пошти й телефону. У кожного в сім'ї може бути свій.</dd></div>
+      <div><dt>Реклама</dt><dd>Її немає. Статистики про тебе програма теж не збирає.</dd></div>
+    </dl>
+    <a href="privacy.html">Прочитати політику приватності</a>
+  </section>
+
+  <section class="questions wrap" id="questions">
+    <h2>Запитання</h2>
+    <div>
+      <details><summary>На яких комп'ютерах працює?</summary><p>Windows 10 або 11. Потрібен Microsoft Edge, який уже є у Windows, або Google Chrome.</p></details>
+      <details><summary>Чи працює без інтернету?</summary><p>Так. Інтернет потрібен лише для оновлення курсу валют, але курс можна вписати й вручну.</p></details>
+      <details><summary>Як перенести записи на інший комп'ютер?</summary><p>Збережи резервну копію в налаштуваннях і віднови її на новому комп'ютері. Профіль і фото треба буде налаштувати заново.</p></details>
+      <details><summary>Що буде, якщо забути пароль?</summary><p>Відновити його не можна, бо акаунт є лише на твоєму комп'ютері. Запиши пароль у надійному місці.</p></details>
+      <details><summary>Чи зашифровані дані?</summary><p>Ні. Пароль захищає вхід у програму, але людина з доступом до твоїх файлів у Windows може відкрити базу.</p></details>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <a class="brand" href="index.html"><img src="icon.svg" alt="" width="40" height="40">Копійка</a>
+  <span class="get" data-get>Скоро в Microsoft Store</span>
+  <a href="privacy.html">Приватність</a>
+  <small>Дані на знімках вигадані</small>
+</footer>
+</body>
+</html>

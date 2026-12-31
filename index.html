@@ -22,7 +22,7 @@
     <a href="#data">Твої дані</a>
     <a href="#questions">Запитання</a>
   </nav>
-  <span class="get" data-get>Скоро в Microsoft Store</span>
+  <a class="get" href="#download">Завантажити</a>
 </header>
 
 <main id="main">
@@ -106,10 +106,24 @@
     <a href="privacy.html">Прочитати політику приватності</a>
   </section>
 
+  <section class="download wrap" id="download">
+    <div>
+      <h2>Завантажити «Копійку»</h2>
+      <p>Один файл, приблизно 10 МБ. Встановлювати нічого не треба: завантаж і відкрий.</p>
+      <a class="get" href="Kopiyka.exe" download>Завантажити для Windows</a>
+    </div>
+    <div>
+      <h3>Windows може показати попередження</h3>
+      <p>Програма не має платного цифрового підпису, тому Windows не знає її видавця. Якщо файл завантажено саме з цього сайту, натисни «Докладніше», а потім «Все одно виконати».</p>
+      <p>Якщо ввімкнено Smart App Control, Windows може не дозволити запуск зовсім. Вимикати захист заради програми не варто.</p>
+    </div>
+  </section>
+
   <section class="questions wrap" id="questions">
     <h2>Запитання</h2>
     <div>
       <details><summary>На яких комп'ютерах працює?</summary><p>Windows 10 або 11. Потрібен Microsoft Edge, який уже є у Windows, або Google Chrome.</p></details>
+      <details><summary>Як видалити програму?</summary><p>Видали завантажений файл і папку <code>%LOCALAPPDATA%\Kopiyka</code>. У ній лежать і всі записи, тому спершу збережи резервну копію, якщо вони потрібні.</p></details>
       <details><summary>Чи працює без інтернету?</summary><p>Так. Інтернет потрібен лише для оновлення курсу валют, але курс можна вписати й вручну.</p></details>
       <details><summary>Як перенести записи на інший комп'ютер?</summary><p>Збережи резервну копію в налаштуваннях і віднови її на новому комп'ютері. Профіль і фото треба буде налаштувати заново.</p></details>
       <details><summary>Що буде, якщо забути пароль?</summary><p>Відновити його не можна, бо акаунт є лише на твоєму комп'ютері. Запиши пароль у надійному місці.</p></details>
@@ -120,7 +134,7 @@
 
 <footer class="wrap">
   <a class="brand" href="index.html"><img src="icon.svg" alt="" width="40" height="40">Копійка</a>
-  <span class="get" data-get>Скоро в Microsoft Store</span>
+  <a class="get" href="#download">Завантажити</a>
   <a href="privacy.html">Приватність</a>
   <small>Дані на знімках вигадані</small>
 </footer>

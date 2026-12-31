@@ -1,14 +1,3 @@
-// Адреса програми в Microsoft Store. Поки порожня, замість кнопки видно «Скоро».
-const STORE_URL = "";
-
-if (STORE_URL) for (const place of document.querySelectorAll("[data-get]")) {
-  const link = document.createElement("a");
-  link.className = place.className;
-  link.href = STORE_URL;
-  link.textContent = "Завантажити";
-  place.replaceWith(link);
-}
-
 const PATHS = {
   shirt: "M8 4 3 7l2 4 2-1v10h10V10l2 1 2-4-5-3a4 4 0 0 1-8 0z",
   gift: "M4 10h16v10H4zM3 7h18v3H3zM12 7v13M12 7c-4 0-5-4-2.500-4S12 7 12 7zM12 7c4 0 5-4 2.500-4S12 7 12 7z",
